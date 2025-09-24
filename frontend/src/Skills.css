@@ -1,0 +1,29 @@
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  #skills .max-w-5xl {
+    padding-left: 1.5rem;  /* giãn lề trái */
+    padding-right: 1.5rem; /* giãn lề phải */
+  }
+
+  #skills h2 span {
+    padding: 12px 25px; /* thu hẹp padding để vừa mobile */
+  }
+
+  #skills h3 {
+    font-size: 1.25rem;  /* giảm font-size tiêu đề */
+  }
+
+  #skills .grid {
+    gap: 1.5rem; /* giảm khoảng cách giữa các icon */
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); /* thu nhỏ min width icon */
+  }
+
+  #skills p {
+    font-size: 0.75rem; /* giảm chữ label */
+    text-align: center;
+  }
+
+  #skills .flex.flex-col {
+    gap: 0.25rem; /* giảm khoảng cách giữa icon và label */
+  }
+}

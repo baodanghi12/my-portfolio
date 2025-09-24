@@ -1,0 +1,282 @@
+/* ===== About Section Desktop ===== */
+.about-section {
+  min-height: 100vh;
+  background: white;
+  padding-top: 96px;
+}
+
+.about-intro {
+  display: flex;
+  align-items: center;       /* căn giữa chiều dọc */
+  justify-content: center;
+  gap: 2rem;
+  max-width: 1200px;         /* giới hạn chiều rộng tổng thể */
+  margin: 0 auto;            /* căn giữa container */
+}
+
+.about-text {
+  text-align: left;
+  width: 50%; 
+  padding-left: 15rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* căn giữa chiều dọc text với ảnh */
+}
+
+.about-text h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  white-space: nowrap;       /* không xuống hàng */
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  font-weight: 300;
+  margin-bottom: 1rem;
+  color: #4b5563;
+  letter-spacing: 0.05em;
+}
+
+.about-text p {
+  font-size: 1.5rem;
+  color: #4b5563;
+}
+.description-content p {
+  text-align: justify;       /* căn đều hai bên */
+  text-justify: inter-word;  /* căn chỉnh khoảng cách giữa các từ */
+  margin-left: 0;
+  margin-right: 0;
+  line-height: 1.5;
+}
+
+.social-and-cv {
+  margin-top: 1.5rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 56px;   /* bằng chiều cao button download */
+  height: 56px;  /* bằng chiều cao button download */
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.icon.github { background: #1f2937; color: white; }
+.icon.github:hover { background: black; transform: scale(1.1); }
+
+.icon.linkedin { background: #2563eb; color: white; }
+.icon.linkedin:hover { background: #1e40af; transform: scale(1.1); }
+
+.download-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.5rem;
+  height: 3.5rem;
+  background: #16a34a;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-left: 1rem;
+}
+
+.download-btn span { position: relative; z-index: 10; }
+
+.download-border {
+  position: absolute;
+  inset: 0;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  border-image: linear-gradient(90deg, red, orange, yellow, green, cyan, blue, violet) 1;
+}
+
+.download-btn:hover .download-border { opacity: 1; }
+
+.about-image {
+  flex-shrink: 0;
+  width: 650px;
+  height: 650px;
+  display: flex;
+  justify-content: center;
+  align-items: center;  /* căn giữa dọc với text */
+  padding-right: 1rem;
+  perspective: 1000px; /* tạo hiệu ứng 3D */
+}
+
+.image-wrapper {
+  width: 350px;
+  height: 350px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    border-radius: 20px; /* bo góc nhẹ */
+    transform: scale(1.05); /* phóng to nhẹ */
+    transition: transform 0.3s ease, border-radius 0.3s ease;
+}
+.image-wrapper:active {
+  cursor: grabbing;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* About description */
+.about-description {
+  background: black;
+  color: white;
+  padding: 10px 0 20px 0;
+}
+
+.description-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 150px;
+  color: white;
+}
+
+.line {
+  width: 100px;
+  height: 4px;
+  background: white;
+  margin-bottom: 2rem;
+}
+
+.extra-content {
+  overflow: hidden;
+  transition: max-height 0.5s ease;
+}
+
+.toggle-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  .about-intro {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 1rem;
+  }
+
+  .about-text {
+    width: 100% !important;
+    padding: 0 !important;
+    margin-top: 0 !important;
+    padding-left: 2rem; /* giảm để tránh tràn */
+  }
+
+  .about-text h1 {
+    font-size: 2rem;
+    white-space: normal;
+    margin-bottom: 0.5rem; /* giảm khoảng cách với h2 */
+  }
+  .about-text h2 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem; /* giảm khoảng cách với p */
+  }
+  .about-text p {
+    font-size: 1rem;
+    line-height: 1.4; 
+          /* giảm chiều cao dòng */
+    margin-bottom: 0.75rem; /* giảm khoảng cách với social icons */
+  }
+  .description-content p {
+      text-align: justify !important;
+      text-justify: inter-word;
+      line-height: 1.4;
+      margin-left: 0;
+      margin-right: 0;
+    }
+
+  .social-and-cv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 0.75rem auto;
+  }
+
+.icon {
+  width: 48px !important;
+  height: 48px !important;  /* giữ chiều cao */
+}
+
+.icon svg {
+  width: 24px;
+  height: 24px;
+  
+}
+
+.download-btn {
+  height: 48px;          /* bằng với .icon */
+  line-height: 48px;     /* căn chữ giữa theo chiều dọc */
+  font-size: 0.9rem;
+  padding: 0 1rem;
+  margin-top: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-image {
+    width: 80%; 
+     max-width: 400px;  
+    height: auto;          /* để ảnh tỉ lệ đúng */
+    aspect-ratio: 1/1;     /* giữ vuông */
+    padding: 0;
+    margin: 1rem auto;
+    margin-top: -0.55rem;
+    margin-bottom: 5rem;
+}
+
+.about-image .image-wrapper {
+    width: 100%;       /* chiếm hết chiều rộng .about-image */
+    height: 100%;      /* chiếm hết chiều cao .about-image */
+}
+
+.about-image .image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* giữ tỉ lệ, không bị méo */
+}
+
+
+  .description-content {
+    margin: 0.5rem 1rem !important; /* giảm margin trên/dưới */
+    padding: 0;
+    text-align: left !important;
+    
+  }
+
+  .description-content h3 { font-size: 1.25rem; text-align: left;margin-bottom: 0.5rem; }
+  .description-content p {
+    margin-bottom: 0.75rem; /* giảm khoảng cách giữa các đoạn */
+  }
+}

@@ -1,0 +1,42 @@
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  #contact > div {
+    padding-left: 1.5rem;  /* giãn lề trái */
+    padding-right: 1.5rem; /* giãn lề phải */
+  }
+
+  #contact h2 span {
+    padding: 12px 25px; /* thu hẹp padding tiêu đề */
+    font-size: 1rem;
+    display: inline-block;
+    text-align: center;
+  }
+
+  #contact p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    text-align: justify; /* canh đều hai bên */
+    margin-bottom: 1rem;
+  }
+
+  #contact form {
+    max-width: 90%;       /* giảm chiều ngang form */
+    margin: 30px auto 0;  /* căn giữa */
+  }
+
+  #contact form input,
+  #contact form textarea,
+  #contact form label {
+    font-size: 0.85rem;
+    padding: 8px;
+    margin-top: 15px;
+    text-align: justify; /* canh đều text trong input/textarea nếu multiline */
+  }
+
+  #contact button {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    width: 100%;
+    text-align: center;
+  }
+}
